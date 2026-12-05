@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "1.0.18",
-  "notes": "زر «فحص الإشعارات» في قسم الإشعارات لمعرفة سبب عدم وصول إشعارات تيليجرام.",
+  "versionCode": 19,
+  "versionName": "1.0.19",
+  "notes": "فحص الإشعارات في قسم الإشعارات، والتحقق من التحديثات عند كل فتح للتطبيق.",
   "url": "https://github.com/zaterqubati/AlamTech-Updates/raw/main/AlamTechNet.apk",
   "force": false,
   "message": "شكراً لاستخدامكم تطبيقنا 🌹",
