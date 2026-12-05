@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.0.19",
-  "notes": "فحص الإشعارات في قسم الإشعارات، والتحقق من التحديثات عند كل فتح للتطبيق.",
+  "versionCode": 20,
+  "versionName": "1.0.20",
+  "notes": "تحسين تسجيل الدخول: اختيار الاتصال المشفّر تلقائياً حسب المنفذ، ورسائل أوضح عند انقطاع الاتصال.",
   "url": "https://github.com/zaterqubati/AlamTech-Updates/raw/main/AlamTechNet.apk",
   "force": false,
   "message": "شكراً لاستخدامكم تطبيقنا 🌹",
