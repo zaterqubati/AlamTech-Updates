@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "1.0.16",
-  "notes": "تحسين التفعيل: يمكن لصق رسالة التفعيل كاملة.",
+  "versionCode": 18,
+  "versionName": "1.0.18",
+  "notes": "زر «فحص الإشعارات» في قسم الإشعارات لمعرفة سبب عدم وصول إشعارات تيليجرام.",
   "url": "https://github.com/zaterqubati/AlamTech-Updates/raw/main/AlamTechNet.apk",
   "force": false,
   "message": "شكراً لاستخدامكم تطبيقنا 🌹",
