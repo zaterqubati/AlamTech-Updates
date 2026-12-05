@@ -1,10 +1,10 @@
 {
-  "versionCode": 14,
-  "versionName": "1.0.14",
-  "notes": "استوديو صفحات الدخول، حذف الكروت المنتهية تلقائياً، النسخ الاحتياطي إلى تيليجرام، تقرير المبيعات.",
+  "versionCode": 15,
+  "versionName": "1.0.15",
+  "notes": "تحسينات عامة.",
   "url": "https://github.com/zaterqubati/AlamTech-Updates/raw/main/AlamTechNet.apk",
   "force": false,
-  "message": "شكرا لستخدامكم تطبيقنا",
-  "messageTitle": "",
-  "messageId": ""
+  "message": "شكراً لاستخدامكم تطبيقنا 🌹",
+  "messageTitle": "عالم التقنية للشبكات",
+  "messageId": "thanks1"
 }
