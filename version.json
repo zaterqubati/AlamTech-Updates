@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "1.0.23",
-  "notes": "الوضع النهاري والليلي: تلقائي حسب إعداد الجوال، أو نهاري، أو ليلي (زر 🌓 أعلى الشاشة).",
+  "versionCode": 24,
+  "versionName": "1.0.24",
+  "notes": "مراقبة الواجهات: رسم مباشر بدقة ثانية، وسجل استخدام يومي/شهري يسجّله الراوتر حتى والتطبيق مغلق.",
   "url": "https://github.com/zaterqubati/AlamTech-Updates/raw/main/AlamTechNet.apk",
   "force": false,
   "message": "شكراً لاستخدامكم تطبيقنا 🌹",
