@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "1.0.22",
-  "notes": "«راوتراتي»: حفظ عدة راوترات والدخول والتبديل بينها بضغطة (النسخة الكاملة).",
+  "versionCode": 23,
+  "versionName": "1.0.23",
+  "notes": "الوضع النهاري والليلي: تلقائي حسب إعداد الجوال، أو نهاري، أو ليلي (زر 🌓 أعلى الشاشة).",
   "url": "https://github.com/zaterqubati/AlamTech-Updates/raw/main/AlamTechNet.apk",
   "force": false,
   "message": "شكراً لاستخدامكم تطبيقنا 🌹",
