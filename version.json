@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "1.0.21",
-  "notes": "دمج الخطوط: فحص وحذف إعدادات الدمج القديمة تلقائياً مع نسخة احتياطية، توزيع ثابت لكل مستخدم، وتثبيت أجهزة على خط محدد.",
+  "versionCode": 22,
+  "versionName": "1.0.22",
+  "notes": "«راوتراتي»: حفظ عدة راوترات والدخول والتبديل بينها بضغطة (النسخة الكاملة).",
   "url": "https://github.com/zaterqubati/AlamTech-Updates/raw/main/AlamTechNet.apk",
   "force": false,
   "message": "شكراً لاستخدامكم تطبيقنا 🌹",
