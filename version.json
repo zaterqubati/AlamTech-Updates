@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "1.0.24",
-  "notes": "مراقبة الواجهات: رسم مباشر بدقة ثانية، وسجل استخدام يومي/شهري يسجّله الراوتر حتى والتطبيق مغلق.",
+  "versionCode": 26,
+  "versionName": "1.0.26",
+  "notes": "التحكم عن بعد بضغطة واحدة: التطبيق يُعدّ الراوتر ويتصل من خارج الشبكة تلقائياً بدون تطبيق WireGuard.",
   "url": "https://github.com/zaterqubati/AlamTech-Updates/raw/main/AlamTechNet.apk",
   "force": false,
   "message": "شكراً لاستخدامكم تطبيقنا 🌹",
