@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "1.0.28",
-  "notes": "حماية التفعيل: يبقى التفعيل بعد مسح بيانات التطبيق، ولا يُمدَّد الاشتراك بإرجاع تاريخ الجوال.",
+  "versionCode": 29,
+  "versionName": "1.0.29",
+  "notes": "قسم Scripts: حل مشكلة «الكرت مستخدم بجهاز آخر» عند التنقل بين الأنتينات، وحلول المشاكل الشائعة، وترمينال ميكروتك.",
   "url": "https://github.com/zaterqubati/AlamTech-Updates/raw/main/AlamTechNet.apk",
   "force": false,
   "message": "شكراً لاستخدامكم تطبيقنا 🌹",
