@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "1.0.29",
-  "notes": "قسم Scripts: حل مشكلة «الكرت مستخدم بجهاز آخر» عند التنقل بين الأنتينات، وحلول المشاكل الشائعة، وترمينال ميكروتك.",
+  "versionCode": 30,
+  "versionName": "1.0.30",
+  "notes": "قسم Scripts (حل التنقل بين الأنتينات، حلول المشاكل، الترمينال) صار ضمن النسخة الكاملة.",
   "url": "https://github.com/zaterqubati/AlamTech-Updates/raw/main/AlamTechNet.apk",
   "force": false,
   "message": "شكراً لاستخدامكم تطبيقنا 🌹",
