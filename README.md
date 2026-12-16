@@ -1,4 +1,4 @@
-# عالم التقنية للشبكات — تطبيق التحكم بأجهزة ميكروتك
+# ميكروتك ماستر — تطبيق التحكم بأجهزة ميكروتك
 
 ## ⬇️ تحميل التطبيق
 **[اضغط هنا لتحميل آخر إصدار (AlamTechNet.apk)](https://github.com/zaterqubati/AlamTech-Updates/raw/main/AlamTechNet.apk)**
