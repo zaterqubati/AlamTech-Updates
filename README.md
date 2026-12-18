@@ -1,7 +1,7 @@
 # ميكروتك ماستر — تطبيق التحكم بأجهزة ميكروتك
 
 ## ⬇️ تحميل التطبيق
-**[اضغط هنا لتحميل آخر إصدار (AlamTechNet.apk)](https://github.com/zaterqubati/AlamTech-Updates/raw/main/AlamTechNet.apk)**
+**[اضغط هنا لتحميل آخر إصدار (MikroTikMaster.apk)](https://github.com/zaterqubati/AlamTech-Updates/raw/main/MikroTikMaster.apk)**
 
 بعد التحميل افتح الملف واضغط «تثبيت». إذا طلب الجوال السماح بالتثبيت من مصادر غير معروفة فوافق.
 للتحديث: ثبّت الإصدار الجديد فوق القديم، وتبقى إعداداتك وتفعيلك كما هي.
